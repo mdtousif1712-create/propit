@@ -1,0 +1,98 @@
+[
+  {
+    "id": "news-1",
+    "title": "Namma Metro Blue Line ORR-Airport Stretch Accelerated for 2026 Deadline",
+    "summary": "BMRCL confirms high-speed execution of the Outer Ring Road to Kempegowda International Airport metro link, set to slash commute times for over 600,000 tech employees.",
+    "locality_id": "loc-bellandur",
+    "locality": "Bellandur",
+    "sentiment": "Positive",
+    "sentiment_score": 0.88,
+    "source": "Bangalore Urban Infrastructure Monitor",
+    "date": "2026-02-14",
+    "category": "Infrastructure"
+  },
+  {
+    "id": "news-2",
+    "title": "Global Capability Centers (GCCs) Lease Record 14 Million Sq.Ft in Bengaluru East",
+    "summary": "Surging demand for enterprise AI and engineering hubs fuels massive commercial absorption across Whitefield and Outer Ring Road tech corridors.",
+    "locality_id": "loc-whitefield",
+    "locality": "Whitefield",
+    "sentiment": "Positive",
+    "sentiment_score": 0.92,
+    "source": "Commercial Realty Daily",
+    "date": "2026-02-18",
+    "category": "Employment Growth"
+  },
+  {
+    "id": "news-3",
+    "title": "Water Supply Augmentation Project Reaches Advanced Stage in Sarjapur and Bellandur",
+    "summary": "BWSSB Cauvery Stage V phase completions bring piped water connections to 110 villages including key residential sectors along Sarjapur Road.",
+    "locality_id": "loc-sarjapur-road",
+    "locality": "Sarjapur Road",
+    "sentiment": "Positive",
+    "sentiment_score": 0.74,
+    "source": "Karnataka Urban Chronicle",
+    "date": "2026-01-29",
+    "category": "Civic Amenities"
+  },
+  {
+    "id": "news-4",
+    "title": "Devanahalli Real Estate Sees 28% Inflow Spike as Foxconn Ramps Up Production",
+    "summary": "Industrial expansion around KIADB Aerospace Park triggers fierce investor interest in residential townships and plotted developments in North Bengaluru.",
+    "locality_id": "loc-devanahalli",
+    "locality": "Devanahalli",
+    "sentiment": "Positive",
+    "sentiment_score": 0.85,
+    "source": "Financial Express Bangalore",
+    "date": "2026-02-05",
+    "category": "Industrial Development"
+  },
+  {
+    "id": "news-5",
+    "title": "Monsoon Preparedness and Storm Water Drain Remodeling Underway in Mahadevapura",
+    "summary": "BBMP clears encroachments along major storm water drains to mitigate localized waterlogging during heavy precipitation events in East Bengaluru.",
+    "locality_id": "loc-marathahalli",
+    "locality": "Marathahalli",
+    "sentiment": "Neutral",
+    "sentiment_score": 0.12,
+    "source": "Deccan Herald",
+    "date": "2026-02-10",
+    "category": "Environment & Civic"
+  },
+  {
+    "id": "news-6",
+    "title": "Karnataka RERA Cracks Down on Delayed Villa Projects in Kanakapura Road Corridor",
+    "summary": "Regulatory authorities impose penalties on three unapproved layouts, reinforcing strict compliance standards for land and villa developers.",
+    "locality_id": "loc-kanakapura-road",
+    "locality": "Kanakapura Road",
+    "sentiment": "Neutral",
+    "sentiment_score": -0.05,
+    "source": "The Hindu Real Estate Desk",
+    "date": "2026-01-20",
+    "category": "Regulation"
+  },
+  {
+    "id": "news-7",
+    "title": "Rental Yields in Electronic City Reach 5.4% Bolstered by Yellow Line Metro Opening",
+    "summary": "Full commercial operations on the RV Road to Bommasandra metro line unlock seamless connectivity for over 150,000 workforce commuters.",
+    "locality_id": "loc-electronic-city",
+    "locality": "Electronic City",
+    "sentiment": "Positive",
+    "sentiment_score": 0.89,
+    "source": "Economic Times Realty",
+    "date": "2026-02-22",
+    "category": "Rental Market"
+  },
+  {
+    "id": "news-8",
+    "title": "Luxury Enclaves in Indiranagar and Koramangala Maintain Scarcity Premium",
+    "summary": "Extremely limited supply of independent plots and prime apartment redevelopments keeps secondary market valuations resilient above \u20b918,000/sq.ft.",
+    "locality_id": "loc-indiranagar",
+    "locality": "Indiranagar",
+    "sentiment": "Positive",
+    "sentiment_score": 0.78,
+    "source": "Bangalore Business Standard",
+    "date": "2026-02-01",
+    "category": "Luxury Market"
+  }
+]

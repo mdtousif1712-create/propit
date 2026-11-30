@@ -1,0 +1,15 @@
+{
+  "dataset_name": "Bengaluru Real Estate Market Benchmark Corpus",
+  "last_updated": "2026-11-29",
+  "coverage": "Greater Bengaluru Metropolitan Region (BBMP + BDA + BMRDA)",
+  "authorized_sources": [
+    "Karnataka Department of Stamps and Registration Guidance Value Notifications",
+    "Karnataka Real Estate Regulatory Authority (K-RERA) Registered Project Filings",
+    "BMRCL Namma Metro Operational and Phase II/III Progress Bulletins",
+    "BBMP Comprehensive Development Plan & Ward GIS Maps",
+    "Directorate of Economics and Statistics, Govt of Karnataka"
+  ],
+  "data_license": "Public Open Data / Official Government Disclosure Compliance",
+  "localities_count": 22,
+  "infrastructure_count": 18
+}

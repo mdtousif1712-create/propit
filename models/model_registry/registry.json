@@ -1,0 +1,54 @@
+{
+  "property_price_estimation": {
+    "model_name": "PropertyPriceEstimator",
+    "version": "1.0.0",
+    "architecture": "Multi-Input Deep Neural Network (Numerical + Embeddings + Geo)",
+    "mae_inr": 1775511.5,
+    "rmse_inr": 2609100.06,
+    "r2_score": 0.9888,
+    "mape_percent": 7.93,
+    "training_samples": 2000,
+    "validation_samples": 500,
+    "timestamp": "2026-11-29T22:26:46.949596"
+  },
+  "price_forecasting_lstm": {
+    "model_name": "PriceForecastLSTM",
+    "version": "1.0.0",
+    "architecture": "Multivariate Stacked 2-Layer LSTM with Projection Head",
+    "r2_score": 0.8352,
+    "mae_1yr_multiple": 0.0526,
+    "mae_3yr_multiple": 0.0908,
+    "mae_5yr_multiple": 0.1179,
+    "baseline_mae": 0.1603,
+    "lstm_mae": 0.0871,
+    "improvement_over_baseline_pct": 45.68,
+    "training_sequences": 158,
+    "validation_sequences": 40,
+    "timestamp": "2026-11-29T22:26:58.474472"
+  },
+  "locality_growth": {
+    "model_name": "LocalityGrowthPredictor",
+    "version": "1.0.0",
+    "r2_score": 0.286,
+    "mae_score": 3.98,
+    "samples": 22,
+    "timestamp": "2026-11-29T22:26:59.547215"
+  },
+  "rental_estimation": {
+    "model_name": "RentalPriceEstimator",
+    "version": "1.0.0",
+    "r2_score": 0.9828,
+    "mae_rent_inr": 7120.31,
+    "mape_percent": 8.4,
+    "training_samples": 1684,
+    "validation_samples": 422,
+    "timestamp": "2026-11-29T22:27:17.584419"
+  },
+  "risk_classification": {
+    "model_name": "InvestmentRiskClassifier",
+    "version": "1.0.0",
+    "accuracy": 1.0,
+    "samples": 22,
+    "timestamp": "2026-11-29T22:27:18.125423"
+  }
+}
