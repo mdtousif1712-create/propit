@@ -2,10 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   TrendingUp,
-  Building,
   Percent,
-  Activity,
-  ShieldAlert,
   ArrowUpRight,
   Sparkles,
   MapPin,
@@ -29,7 +26,6 @@ import {
 } from 'recharts';
 import { api } from '../services/api';
 import { MarketOverview, LocalitySummary, InfrastructureItem, NewsArticle } from '../types';
-import { MetricCard } from '../components/MetricCard';
 import { BengaluruMap } from '../components/BengaluruMap';
 
 export const DashboardPage: React.FC = () => {
@@ -126,58 +122,6 @@ export const DashboardPage: React.FC = () => {
             </button>
           </div>
         </div>
-      </div>
-
-      {/* Primary KPI Grid (6 Bento Metrics) */}
-      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3.5">
-        <MetricCard
-          title="Avg Price / Sq.Ft"
-          value={`₹${overview?.average_price_sqft.toLocaleString()}`}
-          subtitle="City-wide average rate"
-          badge="+12.4% YoY"
-          badgeType="positive"
-          icon={Building}
-        />
-        <MetricCard
-          title="Median Price"
-          value={`₹${((overview?.median_property_price || 0) / 10000000).toFixed(2)} Cr`}
-          subtitle="Standard 1,350 sq.ft unit"
-          badge="Balanced"
-          badgeType="neutral"
-          icon={BarChart3}
-        />
-        <MetricCard
-          title="10-Yr City CAGR"
-          value={`${overview?.bengaluru_10yr_cagr}%`}
-          subtitle="2016–2026 Annualized"
-          badge="Long-Term"
-          badgeType="accent"
-          icon={TrendingUp}
-        />
-        <MetricCard
-          title="Avg Rental Yield"
-          value={`${overview?.current_average_rental_yield}%`}
-          subtitle="Tech corridor premium"
-          badge="High Cashflow"
-          badgeType="positive"
-          icon={Percent}
-        />
-        <MetricCard
-          title="Market Demand"
-          value={`${overview?.market_demand_index}/100`}
-          subtitle={overview?.market_balance || "High Demand"}
-          badge="Bullish"
-          badgeType="positive"
-          icon={Activity}
-        />
-        <MetricCard
-          title="Price Volatility"
-          value={`${overview?.price_volatility_score}%`}
-          subtitle="Low structural risk"
-          badge="Stable"
-          badgeType="positive"
-          icon={ShieldAlert}
-        />
       </div>
 
       {/* Interactive Map & Top Micro-Markets */}
