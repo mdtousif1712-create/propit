@@ -53,6 +53,7 @@ app.add_middleware(
 app.include_router(api_router, prefix=settings.API_V1_STR)
 
 @app.get("/health")
+@app.get("/api/health")
 def health_check():
     global ml_engine
     if ml_engine is None:
@@ -68,6 +69,7 @@ def health_check():
     }
 
 @app.get("/")
+@app.get("/api")
 def root():
     return {
         "platform": settings.PROJECT_NAME,
